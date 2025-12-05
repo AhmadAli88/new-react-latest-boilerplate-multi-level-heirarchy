@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import "./css/Satoshi.css";
+
+@theme {
+  --color-priButtCol: #60a5fa;
+  --color-SecButtCol: #3f9ff;
+  --color-TerButtCol: #000;
+  --color-priText: #fff;
+  --color-mainbg: #000;
+
+  /* fonts */
+  --font-satoshi-light: "Satoshi-Light", sans-serif;
+  --font-satoshi-bold: "Satoshi-Bold", sans-serif;
+  --font-satoshi-regular: "Satoshi-Regular", sans-serif;
+
+  --font-satoshi-medium: "Satoshi-Medium", sans-serif;
+  --font-satoshi-black: "Satoshi-Black", sans-serif;
+  --font-satoshi-variable: "Satoshi-Variable", sans-serif;
+
+}
